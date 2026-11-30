@@ -1,0 +1,11 @@
+Database verification
+=====================
+Tables: Applications, Companies, Interviews, Job_Skills, Jobs, Skills, Student_Skills, Students
+Applications: 10 rows
+Companies: 5 rows
+Interviews: 4 rows
+Job_Skills: 22 rows
+Jobs: 8 rows
+Skills: 12 rows
+Student_Skills: 28 rows
+Students: 8 rows
