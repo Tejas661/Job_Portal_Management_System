@@ -1,3 +1,4 @@
+
 # Job Portal Management System
 
 A beginner-friendly DBMS project using **SQLite, SQL, Python, Pandas, Matplotlib and Jupyter Notebook**.
@@ -84,3 +85,5 @@ Job_Portal_Management_System/
 4. Run 4–5 SQL queries (JOIN, GROUP BY, HAVING, subquery, window function).
 5. Open the notebook dashboard and explain the charts.
 6. Explain possible future improvements.
+
+
